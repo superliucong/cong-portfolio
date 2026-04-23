@@ -148,7 +148,7 @@ h1 {
   color: #555555;
 }
 
-..link-text {
+.link-text {
   color: #111111;          /* 黑色 */
   text-decoration: none;   /* 去掉下划线 */
   border-bottom: 1px solid #111111;  /* 用细线替代（更高级） */
